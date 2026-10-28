@@ -33,5 +33,8 @@
     "obsidian": "^1.13.1",
     "oxlint": "^1.90.0",
     "typescript": "^7.0.2"
+  },
+  "optionalDependencies": {
+    "quizcraft": "github:quannh-netalik/quizcraft#0e35dc78799d7a6a7b6e90e32ca843863cb9f26d"
   }
 }
